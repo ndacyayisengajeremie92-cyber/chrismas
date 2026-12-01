@@ -1,0 +1,8 @@
+{
+  "name": "Noël Starlight — Christmas Day Animated Sky",
+  "description": "An interactive Christmas Day night sky with multi-colored twinkling stars, a glowing Christmas tree constellation, gentle snowfall, and interactive starlight wishes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
